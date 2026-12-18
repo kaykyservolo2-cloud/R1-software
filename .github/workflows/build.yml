@@ -10,6 +10,6 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with: {gradle-version: '8.7'}
       - run: yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses || true
-      - run: unzip -o r1-app.zip -d src && cd src && gradle assembleDebug --no-daemon
+      - run: unzip -o "r1-app (2).zip" -d src && cd src && gradle assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with: {name: R1-No-Cll-APK, path: src/app/build/outputs/apk/debug/app-debug.apk}
