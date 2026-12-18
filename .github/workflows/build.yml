@@ -17,7 +17,7 @@ jobs:
           java-version: 17
 
       - name: Descompactar app
-        run: unzip -o "r1-novo.zip"
+        run: unzip -o "r1-novo2.zip"
 
       - name: Compilar APK
         run: gradle assembleDebug --stacktrace
